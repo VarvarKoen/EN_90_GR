@@ -2080,6 +2080,11 @@ let en_1990_gr = [
 			pack : EN_1990_GR_PACK_11,
 			group : 'Nine Inch Nails',
 			song : "Closer (1994)"
+		},
+		{
+			pack : EN_1990_GR_PACK_11,
+			group : 'Static-X',
+			song : "Push It (1999)"
 		}
 ];
 
